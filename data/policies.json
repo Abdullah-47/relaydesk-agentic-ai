@@ -1,0 +1,8 @@
+[
+  {"id":"P-101","title":"Duplicate payment","text":"If a subscription payment is charged twice, confirm the transaction in the CRM, then create a billing review ticket with the customer's consent. A billing specialist verifies the charge and replies within two business days. Do not promise a refund before review."},
+  {"id":"P-102","title":"Refund eligibility","text":"Customers may request a refund within 14 days of their first subscription purchase if the service has not been substantially used. Refund approval is performed by a billing specialist. Duplicate payments require separate billing review."},
+  {"id":"P-103","title":"Account access and reset","text":"If customers cannot sign in, direct them to the account reset page and advise them to check their verified email. Never ask for passwords, one-time codes, or card numbers. Escalate persistent lockouts to an account specialist with consent."},
+  {"id":"P-104","title":"Delivery and service status","text":"Customers can view the current service status in the CRM. If a service outage continues after troubleshooting, a support ticket can be created with consent. A human specialist handles unresolved incidents."},
+  {"id":"P-105","title":"Human support and escalation","text":"A customer can request a human agent at any time. Open an escalation ticket only after confirmation. Provide the customer with a ticket reference and explain that a specialist will follow up."},
+  {"id":"P-106","title":"Cancellation","text":"Customers can cancel their subscription at the end of their billing cycle from account settings. Cancellation does not automatically grant a refund. For billing disputes or inaccessible accounts, contact human support."}
+]
