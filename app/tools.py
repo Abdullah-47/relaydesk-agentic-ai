@@ -5,7 +5,8 @@ from app.config import settings
 
 class CRMTools:
     def __init__(self, client=None, base_url=None, token=None):
-        self.client = client or httpx.Client(timeout=httpx.Timeout(5.0))
+        # The demo service is local/explicitly configured, so don't inherit system proxies.
+        self.client = client or httpx.Client(timeout=httpx.Timeout(5.0), trust_env=False)
         self.base_url = (base_url or settings.backend_url).rstrip("/")
         self.headers = {"X-Service-Token": token or settings.backend_token}
 
